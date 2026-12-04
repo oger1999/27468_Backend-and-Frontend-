@@ -96,7 +96,7 @@ function Office() {
     return (
         <main className="office-page">
             <header className="office-page__header">
-                <p className="office-page__eyebrow">Library management</p>
+                <p className="office-page__eyebrow">Office management</p>
                 <h1>Available offices</h1>
                 <p>Search office records by name or office number.</p>
             </header>
@@ -142,7 +142,7 @@ function Office() {
                                                 className="office-button office-button--delete"
                                                 type="button"
                                                 onClick={() => deleteOffice(office.officeNumber)}
-                                                disabled={office.officeNumber === 0 || deletingOfficeNumber === office.officeNumber}
+                                                disabled={deletingOfficeNumber === office.officeNumber}
                                             >
                                                 {deletingOfficeNumber === office.officeNumber ? 'Deleting…' : 'Delete'}
                                             </button>
